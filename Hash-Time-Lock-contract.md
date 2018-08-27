@@ -1,8 +1,9 @@
 # Home
+- [Description](#Description)
 - [Basic](#Basic)
 - [Command Description](#Command)
 - [Start tutorial](#tutorial)
-- [Description](#Description)
+
 
 ## Description
 The following is a brief description of the transfer operations between different Seele's chains or slices. For other chain (such as Ethereum) and seele cross-chain operation, please refer to the following steps, just need to replace one of the chains or fragments into the chain of Ethereum.
@@ -52,10 +53,11 @@ GLOBAL OPTIONS:
 ***
 
 ## Command
+
 - [create](#create)
 - [gensecret](#gensecret)
 - [getbalance](#getbalance)
-- [getContractById](#getContractById)
+- [getContractById](#getcontractbyid)
 - [getreceipt](#getreceipt)
 - [init](#init)
 - [participate](#participate)
@@ -583,7 +585,7 @@ swap getbalance --account 0x0a57a2714e193b7ac50475ce625f2dcfb483d741 --address 1
 `help, h is for getting help`
 ***
 
-## tutorial
+## Tutorial
 
 Two different Seele chain seele1 and seele2 exchanges
 Refer to [start seele](https://github.com/seeleteam/go-seele/wiki/Getting-Started-With-Seele) for starting two Seele chains or two shards:
