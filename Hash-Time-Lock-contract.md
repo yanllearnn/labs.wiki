@@ -1,14 +1,14 @@
 # Home
-- [Description](#Description)
-- [Basic](#Basic)
-- [Command Description](#Command)
+- [Description](#description)
+- [Basic](#basic)
+- [Command Description](#command)
 - [Start tutorial](#tutorial)
 
 
 ## Description
 The following is a brief description of the transfer operations between different Seele's chains or slices. For other chain (such as Ethereum) and seele cross-chain operation, please refer to the following steps, just need to replace one of the chains or fragments into the chain of Ethereum.
 
-## Basic：
+## Basic
 
 - 1、	Required at least two Seele chains or shards.
 
